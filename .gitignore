@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env*
+.vercel/
+
+# 315 MB, over the 100 MB GitHub allows per file. Remake it with tools/film.
+video/

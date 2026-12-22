@@ -1,0 +1,16 @@
+:root { color-scheme: dark; }
+html, body { margin: 0; height: 100%; background: #14100c; overflow: hidden; font: 13px/1.4 "Avenir Next", "Segoe UI", system-ui, sans-serif; color: #e9dfcf; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; }
+#loader { position: fixed; inset: 0; display: grid; place-content: center; justify-items: start; gap: 14px; background: #14100c; transition: opacity 1.4s ease; z-index: 5; }
+#loader.done { opacity: 0; pointer-events: none; }
+#loader h1 { margin: 0; font: 400 30px/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: #efe3cd; }
+#loader p { margin: 0; color: #a99a83; min-height: 1.4em; }
+.track { width: min(320px, 70vw); height: 2px; background: #3a3026; }
+.track i { display: block; height: 100%; width: 0; background: #d8a868; transition: width .25s; }
+#walk-hint { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); padding: 9px 14px; background: rgb(20 16 12 / .72); border-radius: 4px; color: #e9dfcf; pointer-events: none; white-space: nowrap; }
+#reticle { position: fixed; left: 50%; top: 50%; width: 4px; height: 4px; margin: -2px; border-radius: 50%; background: rgb(255 240 215 / .65); pointer-events: none; }
+.lil-gui.lil-root, .lil-gui.lil-root .lil-gui { --width: 308px; --background-color: rgb(24 19 15 / .90); --title-background-color: rgb(38 30 23 / .95); --title-text-color: #efe3cd; --text-color: #d9cdb9; --widget-color: #453829; --hover-color: #56462f; --focus-color: #6a5638; --number-color: #e3b373; --string-color: #e3b373; --font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; --font-size: 11.5px; --folder-indent: 6px; --scrollbar-width: 6px; }
+.lil-gui.lil-root { max-height: calc(100vh - 24px); top: 12px; right: 12px; border-radius: 5px; }
+@media (max-width: 620px) { .lil-gui.lil-root { --width: min(270px, calc(100vw - 24px)); } }
+@media (prefers-reduced-motion: reduce) { #loader { transition: none; } }
+.lil-gui[hidden] { display: none !important; }
