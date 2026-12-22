@@ -2,6 +2,10 @@
 
 An abandoned Victorian railway station, built in Three.js and lit in real time.
 
+**[Open it in your browser](https://forgotten-terminal.vercel.app)** (best on a computer with a good graphics chip)
+
+![The station on a golden morning](shots/preset-golden-hour.jpg)
+
 ## Run it
 
 ```bash
